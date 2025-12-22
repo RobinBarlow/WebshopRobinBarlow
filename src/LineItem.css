@@ -1,0 +1,28 @@
+/* src/components/LineItem.css */
+.line-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px solid #4caf50; /* grüne Umrandung */
+    padding: 1rem;
+    margin-bottom: 1rem;
+    background-color: #f9fff9;
+    border-radius: 8px;
+    font-family: sans-serif;
+}
+
+.item-name {
+    flex: 2;
+    font-weight: bold;
+}
+
+.item-quantity {
+    flex: 1;
+    text-align: center;
+}
+
+.item-total {
+    flex: 1;
+    text-align: right;
+    font-weight: bold;
+}
