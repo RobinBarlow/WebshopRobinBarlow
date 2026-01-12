@@ -1,6 +1,6 @@
 import React from 'react';
 import Shop from './Shop.jsx';
-import './App.css'; // Das CSS von vorhin bleibt gleich
+import './App.css';
 
 export default function App() {
     return (

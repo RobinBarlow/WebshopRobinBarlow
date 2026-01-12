@@ -29,6 +29,9 @@ const Shop = () => {
         setCart(prev => prev.map(item => item.id === id ? { ...item, quantity: amount } : item));
     };
 
+    const removeFromCart = (id) => {
+        setCart(prev => prev.filter(item => item.id !== id));
+    };
 
     return (
         <div>
@@ -45,6 +48,7 @@ const Shop = () => {
                     <Cart
                         cartItems={cart}
                         updateQuantity={updateQuantity}
+                        removeFromCart={removeFromCart}
                     />
                 ) : (
                     <div>

@@ -10,7 +10,6 @@ const LineItem = ({ item, updateQuantity, removeFromCart }) => {
                 </div>
             </div>
 
-            {/* 2. Spalte: Quantity */}
             <div className="item-quantity">
                 <input
                     type="number"
@@ -20,6 +19,13 @@ const LineItem = ({ item, updateQuantity, removeFromCart }) => {
                 <button onClick={() => removeFromCart(item.id)} className="delete-btn">delete</button>
             </div>
 
+            <div className="item-price">
+                {item.quantity}x {item.price}€
+            </div>
+
+            <div className="item-total">
+                {(item.price * item.quantity).toFixed(2)}€
+            </div>
         </div>
     );
 };
