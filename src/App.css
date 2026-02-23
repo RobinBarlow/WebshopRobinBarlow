@@ -18,6 +18,28 @@ body {
     color: #333;
 }
 
+/* --- HEADER --- */
+.shop-header {
+    background-color: #ffcf00;
+    padding: 15px 20px; /* Weniger Padding an den Seiten für mehr Platz */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 5px solid #d01012;
+    width: 100%;
+}
+
+.logo-placeholder {
+    background-color: #d01012;
+    color: white;
+    font-weight: 900;
+    font-size: 24px;
+    padding: 8px 12px;
+    border: 2px solid #000;
+    font-style: italic;
+    white-space: nowrap; /* Logo bricht nicht um */
+}
+
 .nav-buttons button {
     background: white;
     border: none;

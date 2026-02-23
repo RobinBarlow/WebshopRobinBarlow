@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import Cart from './Cart';
-import Product from "./Produkt.jsx";
 
 const PRODUCTS = [
     { id: 1, name: "City Police Station", price: 99.99, img: "https://via.placeholder.com/200?text=Police+Station" },
@@ -35,11 +34,13 @@ const Shop = () => {
 
     return (
         <div>
+            {/* HEADER: Geht jetzt über die ganze Seite */}
             <header className="shop-header">
                 <div className="logo-placeholder">LEGO Store</div>
                 <div className="nav-buttons">
                     <button onClick={() => setShowCart(false)}>Produkte</button>
-                    <button onClick={() => setShowCart(true)}>Warenkorb ({cart.length})
+                    <button onClick={() => setShowCart(true)}>
+                        Warenkorb ({cart.length})
                     </button>
                 </div>
             </header>
@@ -55,11 +56,15 @@ const Shop = () => {
                         <h2>Product Overview</h2>
                         <div className="product-grid">
                             {PRODUCTS.map(product => (
-                                <Product
-                                    key={product.id}
-                                    product={product}
-                                    onAddToCart={addToCart}
-                                />
+                                <div key={product.id} className="product-card">
+                                    <img src={product.img} alt={product.name} />
+                                    <h3>{product.name}</h3>
+                                    <p>{product.price}€</p>
+                                    <div>
+                                        <button className="btn-details">View Details</button>
+                                        <button className="btn-add" onClick={() => addToCart(product)}>Add to cart</button>
+                                    </div>
+                                </div>
                             ))}
                         </div>
                     </div>

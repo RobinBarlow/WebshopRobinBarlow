@@ -3,7 +3,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border: 2px solid #4caf50; /* grüne Umrandung */
+    border: 2px solid #4caf50;
     padding: 1rem;
     margin-bottom: 1rem;
     background-color: #f9fff9;
